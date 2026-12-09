@@ -31,7 +31,7 @@ A Filament plugin to monitor outdated **Composer** and **NPM** dependencies dire
 - 🟢 View outdated NPM packages with current and latest versions
 - 🔗 Direct links to GitHub releases and NPM package pages
 - 📋 Copy update commands to clipboard
-- 🌍 Multilingual support (English & Spanish included)
+- 🌍 Multilingual support (English, Spanish & Italian included)
 - ⚡ Results cached for 1 hour to avoid slow page loads
 
 ---
@@ -164,6 +164,7 @@ Supports:
 
 - English
 - Spanish
+- Italian
 
 Publish translations:
 
