@@ -31,7 +31,7 @@ A powerful Filament plugin to monitor outdated **Composer** and **NPM** dependen
 - 🟢 **NPM Support**: Monitor updates for `dependencies` and `devDependencies` (npm, pnpm, yarn and bun).
 - 🔍 **Native Filament Tables**: Supports searching, sorting, and filtering out-of-the-box.
 - 📋 **Quick Copy**: Copy update commands (composer require, npm install, etc.) with a single click.
-- 🌍 **Multilingual**: Full support for English and Spanish.
+- 🌍 **Multilingual**: Full support for English, Spanish and Italian.
 - 🚀 **Performance**: Results are cached to ensure instant page loads.
 
 ---
@@ -126,6 +126,7 @@ php artisan vendor:publish --tag="filament-dependency-manager-translations"
 Supported languages:
 - 🇺🇸 English
 - 🇪🇸 Spanish
+- 🇮🇹 Italian
 
 ---
 
