@@ -36,6 +36,18 @@ Before submitting a pull request:
 - Check the codebase to ensure that your feature doesn't already exist.
 - Check the pull requests to ensure that another person hasn't already submitted the feature or fix.
 
+## Translations
+
+Translations live in `resources/lang/<locale>/dependency-manager.php`. If you speak a language
+natively and want to add it:
+
+- Copy `resources/lang/en/dependency-manager.php` to `resources/lang/<locale>/dependency-manager.php`
+  (use the two-letter ISO 639-1 code, e.g. `it` or `pt`).
+- Translate the values and leave the keys untouched.
+- Run `composer test`: a test fails when a locale is missing keys, adds unknown keys or leaves a value empty.
+- Send a pull request, or open a **Translation** issue and paste the array there if you prefer not to use Git.
+  Only translations from native speakers are accepted.
+
 ## Requirements
 
 If the project maintainer has any additional requirements, you will find them listed here.

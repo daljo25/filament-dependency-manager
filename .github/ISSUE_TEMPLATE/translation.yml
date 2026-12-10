@@ -1,0 +1,62 @@
+name: Translation
+description: Submit a translation for a language you speak natively
+title: "[Translation]: "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping translate **Filament Dependency Manager**!
+
+        If you prefer to open a pull request, copy
+        [`resources/lang/en/dependency-manager.php`](https://github.com/daljo25/filament-dependency-manager/blob/5.x/resources/lang/en/dependency-manager.php)
+        to `resources/lang/<locale>/dependency-manager.php`, translate the values
+        without changing the keys, and submit it. Otherwise, fill in this form and
+        we will take care of turning it into a release.
+
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: The language you are translating into.
+      placeholder: Italian
+    validations:
+      required: true
+
+  - type: input
+    id: locale
+    attributes:
+      label: Locale code
+      description: The two-letter ISO 639-1 code used as the directory name (for example `it`, `pt` or `de`).
+      placeholder: it
+    validations:
+      required: true
+
+  - type: textarea
+    id: translations
+    attributes:
+      label: Translation array
+      description: Paste the complete PHP array. Keep every key from the English file and translate only the values.
+      render: php
+      placeholder: |
+        <?php
+
+        return [
+            'navigation' => [
+                'title' => '...',
+            ],
+        ];
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I am a native speaker of this language.
+          required: true
+        - label: I kept every key from the English translation and translated all the values.
+          required: true
+        - label: I am happy for this translation to be released under the package's MIT license.
+          required: true
