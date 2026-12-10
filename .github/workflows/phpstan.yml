@@ -25,6 +25,8 @@ jobs:
 
       - name: Install composer dependencies
         uses: ramsey/composer-install@26d8a556604053a9612623447203a691f406fbe6 # v4
+        env:
+          COMPOSER_NO_BLOCKING: 1
 
       - name: Run PHPStan
         run: ./vendor/bin/phpstan --error-format=github --memory-limit=1G
