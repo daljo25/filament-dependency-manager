@@ -12,15 +12,15 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        php: [8.4, 8.3]
-        laravel: [12.*, 11.*]
+        php: [8.4, 8.5]
+        laravel: [12.*, 13.*]
         stability: [prefer-stable]
         include:
           - laravel: 12.*
             testbench: 10.*
             carbon: 3.*
-          - laravel: 11.*
-            testbench: 9.*
+          - laravel: 13.*
+            testbench: 11.*
             carbon: 3.*
 
     name: P${{ matrix.php }} - L${{ matrix.laravel }} - ${{ matrix.stability }}
