@@ -2,6 +2,16 @@
 
 All notable changes to `filament-dependency-manager` will be documented in this file.
 
+## v3.2.0 - 2026-12-10
+
+### What's new
+
+#### Italian translation
+
+Thanks to @danielebarbaro, the plugin now ships Italian (`it`) next to English and Spanish (#11, #13).
+
+This is the **Filament v3** line: PHP 8.1+ and Laravel 10/11/12.
+
 ## v4.2.0 - 2026-12-10
 
 ### What's new
