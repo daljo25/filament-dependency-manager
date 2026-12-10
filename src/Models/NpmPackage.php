@@ -6,6 +6,13 @@ use Daljo25\FilamentDependencyManager\Services\NpmService;
 use Illuminate\Database\Eloquent\Model;
 use Sushi\Sushi;
 
+/**
+ * @property string $name
+ * @property string $type
+ * @property string $version
+ * @property string $latest
+ * @property string|null $description
+ */
 class NpmPackage extends Model
 {
     use Sushi;

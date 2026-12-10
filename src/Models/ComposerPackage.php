@@ -6,6 +6,12 @@ use Daljo25\FilamentDependencyManager\Services\ComposerService;
 use Illuminate\Database\Eloquent\Model;
 use Sushi\Sushi;
 
+/**
+ * @property string $name
+ * @property string $version
+ * @property string $latest
+ * @property string $description
+ */
 class ComposerPackage extends Model
 {
     use Sushi;

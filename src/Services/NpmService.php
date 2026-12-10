@@ -261,7 +261,7 @@ class NpmService
         $currentParts = explode('.', ltrim($current, '^~v'));
         $latestParts = explode('.', ltrim($latest, '^~v'));
 
-        if (($currentParts[0] ?? 0) !== ($latestParts[0] ?? 0)) {
+        if ($currentParts[0] !== $latestParts[0]) {
             return 'update-possible'; // major
         }
 

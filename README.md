@@ -52,9 +52,13 @@ The plugin automatically adapts to your environment:
 
 | Filament Version | PHP Version | Laravel Version | Branch / Tag |
 |---|---|---|---|
-| **Filament v5** | 8.2+ | 11.x, 12.x, 13.x | `main` / `v5.x` |
+| **Filament v5** | 8.4+ | 12.x, 13.x | `main` / `v5.x` |
 | **Filament v4** | 8.2+ | 11.x, 12.x, 13.x | `4.x` |
 | **Filament v3** | 8.1+ | 10.x, 11.x, 12.x | `3.x` |
+
+The NPM manager runs the package manager available on the host, so use the
+Node.js version your application already targets. **Node.js 24 (LTS) or 26 (LTS)**
+is recommended.
 
 ---
 
